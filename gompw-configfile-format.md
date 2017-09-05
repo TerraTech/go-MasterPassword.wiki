@@ -1,11 +1,19 @@
-### gompw configfile format
+# gompw configfile
+
+## Locations
+**Precedence**
+1. ./gompw.toml
+1. $HOME/.gompw.toml
+1. /etc/gompw.toml
+
+## Format
 All elements are optional
-```toml
+```
 masterPasswordSeed = <string>
 fullname = <string>
 password = <string>
 passwordType = <string>
-site = <site>
+site = <string>
 counter = <uint32>
 ```
-where counter >=1
+_where counter >=1_
